@@ -158,7 +158,7 @@ A **global sidebar filter matrix** dynamically slices the dataset across 7 dimen
 ##  10. Installation & Cloud Deployment Guide
 
 ### Option A: Run Locally
-1. **Clone the repository:** Run **git clone https://github.com/YourUsername/YourRepository.git** and navigate into the folder with **cd YourRepository**.
+1. **Clone the repository:** Run **git clone https://github.com/namanjain007492/1000407_Nmaan_Jain_Player_Injuries_SA.git** and navigate into the folder with **cd YourRepository**.
 2. **Create a virtual environment:** Run **python -m venv venv** and activate it (**source venv/bin/activate** on macOS/Linux or **venv\Scripts\activate** on Windows).
 3. **Install dependencies:** Run **pip install -r requirements.txt**.
 4. **Launch the application:** Run **streamlit run app.py**. The dashboard will open automatically at **http://localhost:8501**.
