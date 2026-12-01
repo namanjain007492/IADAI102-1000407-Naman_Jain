@@ -26,9 +26,8 @@
 8. [Tech Stack & Performance Optimization](#-8-tech-stack--performance-optimization)
 9. [Repository Structure](#-9-repository-structure)
 10. [Installation & Cloud Deployment Guide](#-10-installation--cloud-deployment-guide)
-11. [Dashboard Screenshots](#-11-dashboard-screenshots)
-12. [Future Roadmap](#-12-future-roadmap)
-13. [Author & Submission Details](#-13-author--submission-details)
+11. [Future Roadmap](#-11-future-roadmap)
+12. [Author & Submission Details](#-12-author--submission-details)
 
 ---
 
@@ -159,7 +158,7 @@ A **global sidebar filter matrix** dynamically slices the dataset across 7 dimen
 ##  10. Installation & Cloud Deployment Guide
 
 ### Option A: Run Locally
-1. **Clone the repository:** Run **git clone https://github.com/namanjain007492/1000407_Nmaan_Jain_Player_Injuries_SA.git** and navigate into the folder with **cd YourRepository**.
+1. **Clone the repository:** Run **git clone https://github.com/namanjain007492/IADAI102-1000407-Naman_Jain.git** and navigate into the folder with **cd YourRepository**.
 2. **Create a virtual environment:** Run **python -m venv venv** and activate it (**source venv/bin/activate** on macOS/Linux or **venv\Scripts\activate** on Windows).
 3. **Install dependencies:** Run **pip install -r requirements.txt**.
 4. **Launch the application:** Run **streamlit run app.py**. The dashboard will open automatically at **http://localhost:8501**.
@@ -172,32 +171,20 @@ A **global sidebar filter matrix** dynamically slices the dataset across 7 dimen
 
 ---
 
-##  11. Dashboard Screenshots
-
-| Executive Command Center & ETL Audit | Core EDA & Performance Drop Visuals |
-| :---: | :---: |
-| ![ETL Audit](screenshots/hero_and_etl.png) | ![EDA Charts](screenshots/eda_visualizations.png) |
-
-| Spatial Pitch Map & Monte Carlo Simulator |
-| :---: |
-| ![Spatial & Simulator](screenshots/spatial_and_simulator.png) |
-
----
-
-##  12. Future Roadmap
+##  11. Future Roadmap
 * **Live Wearable API Integration:** Connect real-time GPS vest telemetry (Catapult / STATSports) via REST webhooks.
 * **Machine Learning Upgrade:** Replace heuristic relapse scoring with a trained XGBoost / Random Forest classifier with SHAP explainability plots.
 * **Automated PDF Medical Reports:** Add one-click generation of executive medical briefings for coaching staff.
 
 ---
 
-##  13. Author & Submission Details
+##  12. Author & Submission Details
 * **Student Name:** Naman Jain
 * **Candidate Registration Number:** 1000407
 * **School / Institution:** Jain Vidyalaya
 * **Course:** Mathematics for AI-II (Artificial Intelligence)
 
-##  14. Resources
+##  13. Resources
 * (https://pmc.ncbi.nlm.nih.gov/articles/PMC12450946/)
   
 * (https://www.sportsmed.org/football-injuries-and-prevention)
