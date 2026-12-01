@@ -11,7 +11,6 @@
 **CRS:** Artificial Intelligence  
 **Scenario:** Scenario 1 — FootLens Analytics (Player Injuries and Team Performance Dashboard)  
 **Live Web App:** [Launch FootLens AI(https://1000407namanjainplayerinjuries.streamlit.app/)
-
 **Screenshot Link:** (https://canva.link/vytswnqdnuvna4q)
 
 ---
